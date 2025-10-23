@@ -14,4 +14,5 @@ swanlog/
 *.tar
 *.gz*.pt
 *.pt
-*.out*.pt
+*.out
+*.pt
