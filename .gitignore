@@ -4,8 +4,8 @@
 *.ckpt
 
 # 忽略数据集
-data/
-datasets/
+DATA/
+swanlog/
 
 # 忽略临时文件
 *.log
@@ -13,3 +13,4 @@ datasets/
 *.zip
 *.tar
 *.gz*.pt
+*.pt
