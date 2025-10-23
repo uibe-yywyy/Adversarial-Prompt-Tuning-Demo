@@ -12,4 +12,4 @@ datasets/
 *.tmp
 *.zip
 *.tar
-*.gz
+*.gz*.pt
