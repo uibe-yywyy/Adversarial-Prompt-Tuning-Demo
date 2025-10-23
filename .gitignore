@@ -1,0 +1,15 @@
+# 忽略模型文件
+*.pt
+*.pth
+*.ckpt
+
+# 忽略数据集
+data/
+datasets/
+
+# 忽略临时文件
+*.log
+*.tmp
+*.zip
+*.tar
+*.gz
