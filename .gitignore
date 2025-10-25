@@ -2,7 +2,8 @@
 *.pt
 *.pth
 *.ckpt
-
+*.gz
+*.csv
 # 忽略数据集
 DATA/
 swanlog/
@@ -13,7 +14,5 @@ swanlog/
 *.zip
 *.tar
 *.gz*.pt
-*.pt
 *.out
-*.pt
 *.pt
